@@ -50,9 +50,11 @@ extended for a practice.
 ## Screen capacity and pressure at the first meeting
 
 Estate planning and elder law clients are, by definition, often older, sometimes ill, and
-frequently accompanied. New Jersey RPC 1.14 keeps a client with diminished capacity a client, to be
-treated as normally as possible, and lets the attorney take protective action when the client cannot
-act in their own interest.
+frequently accompanied. New Jersey RPC 1.14 keeps a client with diminished capacity a client, the relationship kept as
+normal as reasonably possible, and lets the attorney take reasonably necessary protective action
+only when the attorney reasonably believes the client has diminished capacity, is at risk of
+substantial physical, financial or other harm unless action is taken, and cannot adequately act in
+their own interest.
 
 - **See the client alone** for at least part of every substantive meeting. A relative who refuses
   to leave the room is information.

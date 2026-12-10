@@ -19,7 +19,8 @@ What a practice can do:
   asked.
 - **Reviews and testimonials within the advertising rules.** Client endorsements are permitted
   under the Committee on Attorney Advertising's Opinion 49 (2025), which supersedes its earlier
-  guidance, with the conditions that opinion states; a testimonial that promises a result or
-  compares the lawyer to others without a verifiable basis violates RPC 7.1.
+  guidance, with the conditions that opinion states; a testimonial that is likely to create an
+  unjustified expectation about results, or that compares the lawyer to others without the named
+  source, substantiated basis and disclaimer RPC 7.1(a)(3) requires, violates RPC 7.1.
 - **Measure what the core measures.** Which referred clients stayed, which sources sent the
   matters the firm wants, and which sent the ones it should decline.

@@ -34,7 +34,7 @@ license = "public-domain"
 jurisdiction = "NJ"
 authoritative_for = "The court rules that set the practice's clocks and duties — R. 1:3-1 (computing time), R. 1:21-6 (attorney trust and business accounts and their records), R. 1:21-7 (contingent fees), R. 4:80-6 (notice of probate and proof of mailing), R. 4:85-1 and 4:85-2 (the will-contest window) — and the Rules of Professional Conduct, which are an appendix to Part I: RPC 1.2, 1.4, 1.5, 1.6, 1.7, 1.8, 1.14, 1.15, 5.1, 5.3, 5.4, 7.1 through 7.4. Amended annually by the Supreme Court's omnibus order, ordinarily effective September 1."
 skills = ["counsel:managing-attorney", "counsel:client-intake-and-engagement", "counsel:estate-administration", "counsel:residential-real-estate-closings", "counsel:attorney-review-and-release", "counsel:elder-law-and-medicaid-planning"]
-checked = "2026-10-04"
+checked = "2026-12-10"
 
 [[source]]
 id = "nj-court-holidays"
@@ -142,9 +142,9 @@ publisher = "New Jersey Division of Taxation"
 url = "https://www.nj.gov/treasury/taxation/inheritance-estate/estatetax.shtml"
 license = "free-to-read"
 jurisdiction = "NJ"
-authoritative_for = "Which New Jersey assets cannot be transferred without a tax waiver, who may use the self-executing Forms L-8 and L-9, and when the Division's Form 0-1 waiver is required instead."
+authoritative_for = "Which New Jersey assets cannot be transferred without a tax waiver, that Class A beneficiaries may use the self-executing Form L-8 for financial (non-real estate) assets, and when the Division's Form 0-1 waiver is required instead. The Form L-9 real property affidavit (itl9.pdf, same publisher) is filed with the Division, is not itself a waiver, and is usable only when every beneficiary is Class A and no return is required."
 skills = ["counsel:estate-administration", "counsel:trust-funding"]
-checked = "2026-10-04"
+checked = "2026-12-10"
 
 [[source]]
 id = "nj-inheritance-beneficiary-classes"
@@ -323,7 +323,7 @@ license = "public-domain-usgov"
 jurisdiction = "US"
 authoritative_for = "The Loan Estimate within three business days of application and the Closing Disclosure received three business days before consummation, with the changes that restart the waiting period — the lender's clock that a closing date is built around."
 skills = ["counsel:residential-real-estate-closings"]
-checked = "2026-10-04"
+checked = "2026-12-10"
 
 [[source]]
 id = "cfpb-reg-x-1024-14"

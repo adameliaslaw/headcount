@@ -7,7 +7,8 @@ constraints:
 
 - **The fee must be reasonable** under New Jersey RPC 1.5(a), judged by the factors the rule lists
   (time and skill, customary charges, the result, the client's constraints), and **its basis must
-  be in writing** for a new client (RPC 1.5(b)). A flat fee is a reasonable fee for a defined
+  be in writing** for every representation except a new matter for a previous client on the same
+  fee structure (RPC 1.5(b)). A flat fee is a reasonable fee for a defined
   scope; the scope is what makes it reasonable, so the package defines what is in and out —
   drafting without funding, administration without the tax return, the closing without the
   lender's work — and the engagement letter says so.

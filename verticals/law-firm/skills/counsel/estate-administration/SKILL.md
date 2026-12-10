@@ -86,8 +86,14 @@ return but still needs waivers.
 
 **Waivers.** New Jersey real estate, and accounts and securities held in a New Jersey institution,
 cannot be transferred without a tax waiver from the Division or a self-executing waiver form.
-Class A beneficiaries use the self-executing forms (Form L-8 for accounts and securities, Form L-9
-for real estate); anyone else waits for the Division's waiver after the return. The lien runs
+For assets passing to Class A beneficiaries, Form L-8 is the self-executing affidavit for New
+Jersey bank accounts, New Jersey stock, brokerage accounts and bonds: it goes to the institution,
+not the Division, and cannot be used for real estate or for an asset that passes into a trust or by
+disclaimer. Form L-9 is the real estate affidavit, filed with the Division, which then issues the
+waiver; it is not itself a waiver and is usable only when every beneficiary is Class A, no tax is
+due and no return is required. Anyone else waits for the Division's waiver (Form 0-1) after the
+return. Real estate held by spouses or civil union partners as tenants by the entirety, and assets
+titled in a bona fide trust, need no waiver at all. The lien runs
 fifteen years (54:35-5). Plan the waivers at the start; they are the reason an estate with a
 non-Class A beneficiary takes a year.
 

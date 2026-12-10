@@ -10,8 +10,10 @@ them goes in a letter.
   (siblings, a child's spouse) exempt on the first $25,000 then 11% to 16%; Class D (everyone
   else) 15% to $700,000 and 16% above; Class E (charities and the State) exempt (N.J.S.A.
   54:34-2, 54:34-4). Due eight months after death with no weekend carry-over; extensions to file
-  only, never to pay; a lien for fifteen years. Waivers from the Division, or the self-executing
-  Forms L-8 and L-9 for Class A, are needed to move New Jersey real estate and accounts.
+  only, never to pay; a lien for fifteen years. Waivers from the Division (Form 0-1), or for Class A
+  beneficiaries the self-executing Form L-8 (accounts and securities) or the Form L-9 affidavit
+  on which the Division issues a real estate waiver without a return, are needed to move New
+  Jersey real estate and accounts.
 - **No New Jersey estate tax** for deaths on or after January 1, 2018.
 - **Federal estate tax.** Form 706 is due nine months after death (26 U.S.C. § 6075(a)), with a
   six-month extension on Form 4768, where the gross estate plus adjusted taxable gifts exceeds
