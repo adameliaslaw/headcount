@@ -11,13 +11,16 @@ holds; the claims it produces are constrained:
   bars a comparison with other lawyers' services unless the comparing organization is named, the
   basis can be substantiated, and the communication carries, readily discernible, "No aspect of
   this advertisement has been approved by the Supreme Court of New Jersey." The Court's comment
-  treats an honor as permissible when the conferrer inquired into fitness, did not sell it, and
-  publishes its methodology. Committee on Attorney Advertising Opinion 42 settles the common case:
+  treats an honor as permissible when the conferrer inquired into fitness, did not sell it, and a
+  plain-language description of its standard or methodology is in the communication or in a
+  convenient public source. Committee on Attorney Advertising Opinion 42 settles the common case:
   a lawyer may state inclusion in a "Super Lawyers" or "Best Lawyers" list with the standard
   described, and may not state that the lawyer is super, best, top or elite.
-- **No claim to be a specialist or certified** except as RPC 7.4 allows: a certification granted
-  by the Supreme Court of New Jersey or by an organization the American Bar Association has
-  approved, with the certifying organization named in the communication. "We focus on estate
+- **No claim to be a specialist or certified** except as RPC 7.4 allows: the communication names
+  the certifying organization and states that the certification was granted by the Supreme Court
+  of New Jersey or by an organization the American Bar Association has approved; a certification
+  from an organization neither has approved may be stated only with that lack of approval clearly
+  identified in each communication. "We focus on estate
   planning" is fine; "estate planning specialist" is not.
 - **Client testimonials and endorsements** follow Committee Opinion 49 (2025), which replaced the
   earlier opinions; read it before the first review is posted.
@@ -26,7 +29,8 @@ holds; the claims it produces are constrained:
   with anyone who has asked not to be contacted, by coercion, within thirty days of a mass
   disaster about compensation for it, or by unsolicited direct contact about a specific event for
   pecuniary gain other than a regular-mail letter marked ADVERTISEMENT with the rule's required
-  notices. A letter to a family after a death is the case that last clause was written for.
+  notices. A letter to a family after a death is unsolicited contact about a specific event, so that last
+  clause governs it.
 - **Keep a copy of every advertisement** for three years with a record of when and where it ran,
   and capture the firm's website at least monthly, kept three years (RPC 7.2(b)).
 

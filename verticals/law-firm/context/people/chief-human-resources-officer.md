@@ -2,9 +2,11 @@
 
 A law firm's organization has a line through it that the core's org design does not draw: what a
 licensed attorney must do personally, and what everyone else may do under supervision. New Jersey
-RPC 5.3 requires reasonable measures to keep non-lawyer conduct compatible with the lawyer's own
-obligations, and makes the attorney answerable for conduct the attorney orders or ratifies, knows
-of and fails to remedy, or failed to investigate; the unauthorized practice of law is a statutory
+RPC 5.3 requires reasonable efforts to keep non-lawyer conduct compatible with the lawyer's own
+obligations, and makes the attorney answerable for a non-lawyer's conduct that would breach the
+Rules if a lawyer did it, when the attorney orders or ratifies it, knows of it as the supervisor in
+time to avoid or mitigate it and takes no reasonable remedial action, or failed to make a
+reasonable investigation that would have shown a propensity for it; the unauthorized practice of law is a statutory
 offense for the staff member and an ethics matter for the firm.
 
 The design consequences:

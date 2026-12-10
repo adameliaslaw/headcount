@@ -81,9 +81,11 @@ takes the earlier reading and a date the firm waits for takes the later one.
 Staff and agents may gather facts, prepare drafts, assemble documents from the attorney's
 instructions, calendar dates and communicate logistics. They may not give legal advice, set or
 negotiate a fee, decide who the client is, sign for the attorney, or release work product. New
-Jersey RPC 5.3 makes the attorney answerable for a non-lawyer's conduct the attorney orders or
-ratifies, knows of and fails to remedy, or failed to investigate, and the 2024 Preliminary
-Guidelines on AI apply that supervision to tools.
+Jersey RPC 5.3 makes the attorney answerable for a non-lawyer's conduct that would breach the Rules
+if a lawyer did it, when the attorney orders or ratifies it, knows of it as the supervisor in time
+to avoid or mitigate it and takes no reasonable remedial action, or failed to make a reasonable
+investigation that would have shown a propensity for it; the 2024 Preliminary Guidelines on AI
+apply that supervision to tools.
 
 Write the line down and give it to every person and every agent that works in the practice. A
 delegation that lives in the attorney's head is reconstructed differently by each new assistant.

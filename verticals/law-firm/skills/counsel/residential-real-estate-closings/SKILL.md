@@ -48,9 +48,11 @@ because a contingency that lapses silently becomes a waiver.
   extension.
 - **Mortgage contingency.** The buyer's protection if the loan is denied; it expires on the
   commitment date unless extended in writing. The lender's disclosures run on their own federal
-  clock — the Loan Estimate within three business days of application, the Closing Disclosure
-  received three business days before consummation (12 CFR § 1026.19(e), (f)) — and a change that
-  reissues the Closing Disclosure can move the closing. Build the closing date with that in mind.
+  clock — the Loan Estimate delivered or mailed by the third business day after application, the
+  Closing Disclosure received no later than three business days before consummation (12 CFR
+  § 1026.19(e), (f)) — and three changes (the APR becoming inaccurate, a different loan product, an
+  added prepayment penalty) require a corrected Closing Disclosure and a new three-day wait
+  (§ 1026.19(f)(2)(ii)), which can move the closing. Build the closing date with that in mind.
 - **Title.** Order the search early; read the commitment for every exception; clear what can be
   cleared (old mortgages of record, judgments against a same-name stranger, a missing discharge)
   and tell the client what cannot. A survey, where the lender or the facts warrant one, is ordered

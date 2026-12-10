@@ -26,7 +26,7 @@ New Jersey Division of Taxation · NJ · **read and cite only — copyrighted, d
 
 <https://www.nj.gov/treasury/taxation/inheritance-estate/estatetax.shtml>
 
-**Authoritative for:** Which New Jersey assets cannot be transferred without a tax waiver, who may use the self-executing Forms L-8 and L-9, and when the Division's Form 0-1 waiver is required instead.
+**Authoritative for:** Which New Jersey assets cannot be transferred without a tax waiver, that Class A beneficiaries may use the self-executing Form L-8 for financial (non-real estate) assets, and when the Division's Form 0-1 waiver is required instead. The Form L-9 real property affidavit (itl9.pdf, same publisher) is filed with the Division, is not itself a waiver, and is usable only when every beneficiary is Class A and no return is required.
 
 ## New Jersey Statutes — current text
 

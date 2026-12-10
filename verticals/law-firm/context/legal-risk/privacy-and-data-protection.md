@@ -1,9 +1,10 @@
 ## In a law practice, confidentiality is a professional duty
 
 A privacy program protects personal data against a regulator's rules. A law firm's duty is older
-and wider: New Jersey RPC 1.6 covers all information relating to the representation, whatever its
-source and whether or not anyone would call it private, and it survives the end of the engagement
-and the death of the client. Privilege is narrower — it protects communications made for legal
+and wider: New Jersey RPC 1.6 covers information relating to the representation, whatever its source
+and whether or not anyone would call it private, unless it is generally known, and the duty
+continues after the engagement ends (RPC 1.9(c)). Whether it outlasts the client's death is not
+stated in the Rules' text (unverified against a New Jersey authority; treat it as continuing). Privilege is narrower — it protects communications made for legal
 advice from compelled disclosure — and it is lost by ordinary carelessness: a client's relative in
 the meeting, advice forwarded to a beneficiary, a file shared with a lender.
 
